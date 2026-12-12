@@ -1,5 +1,7 @@
 ###### wip bleh 
 
+<a href="https://stamp-studio.wasmer.app/" target="_blank"><img src="https://stamp-studio.wasmer.app/stamp-studio-button.gif" alt="Stamp Studio" width="99" height="56"></a>
+
 <!--
 **nightsdeadbody/nightsdeadbody** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
